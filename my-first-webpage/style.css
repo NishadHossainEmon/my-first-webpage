@@ -1,0 +1,235 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.common {
+  width: 78%;
+  margin: 0 auto;
+}
+
+#header,
+#display {
+  margin-bottom: 50px;
+}
+
+#header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 0;
+}
+
+
+#display {
+  display: flex;
+  justify-content: space-between;
+  gap: 25px;
+  background-color: #FEEAE9;
+  border-radius: 15px;
+  padding: 30px 40px;
+}
+
+#display * {
+  margin-bottom: 15px;
+}
+
+#display-content {
+  padding-top: 20px;
+}
+
+#display #display-content h1 {
+  font-family: "Poppins", sans-serif;
+  font-size: 40px;
+}
+
+#display #display-content p {
+  color: #4E4E4E;
+  font-family: "Inter", sans-serif;
+  line-height: 25px;
+}
+
+#display #display-content h2 {
+  color: #FF136F;
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  font-size: 30px;
+}
+
+.btn {
+  color: white;
+  text-align: center;
+  border-radius: 6px;
+  padding: 10px 25px;
+  border: none;
+  background-image: linear-gradient(to bottom, #FF589B, #FF136F);
+  cursor: pointer;
+}
+
+#tv-img {
+  width: 100%;
+  max-width: 400px;
+}
+
+#category,
+#shoes {
+  margin-bottom: 60px;
+}
+
+.heading {
+  font-family: "Poppins", sans-serif;
+  margin-bottom: 20px;
+}
+
+#category-box {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.category-card {
+  display: flex;
+  flex: 1;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 10px;
+  padding: 10px 25px;
+  gap: 15px;
+}
+
+.category-card h1 {
+  color: white;
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+}
+
+#product-box {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.product-card * {
+  margin-bottom: 20px;
+}
+
+.product-card {
+  flex: 1;
+  text-align: center;
+  align-items: center;
+  border: 2px solid #929292;
+  border-radius: 15px;
+}
+
+.product-card.card-1 {
+  padding-top: 24px;
+}
+
+.product-card img {
+  max-width: 300px;
+}
+
+.img-1 {
+  margin-top: -5px;
+}
+
+.black-btn {
+  background-image: none;
+  background-color: black;
+}
+
+.btn-1 {
+  margin-top: 8px;
+}
+
+.product-card h3 {
+  font-size: 22px;
+  font-family: "Poppins", sans-serif;
+
+}
+
+.product-card p {
+  color: #4E4E4E;
+  font-family: "Inter", sans-serif;
+}
+
+/* Bagpack */
+
+#bag-box {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.bag-card * {
+  margin-bottom: 20px;
+}
+
+.bag-card {
+  flex: 1;
+  text-align: center;
+  align-items: center;
+  border: 2px solid #929292;
+  border-radius: 15px;
+  padding-top: 20px;
+}
+
+.bag-card h3 {
+  font-size: 22px;
+  font-family: "Poppins", sans-serif;
+
+}
+
+.bag-card p {
+  color: #4E4E4E;
+  font-family: "Inter", sans-serif;
+}
+
+#bag {
+  margin-bottom: 90px;
+}
+
+#last-section {
+  background-color: #FFF2F1;
+  padding: 90px;
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+#last-section * {
+  margin-bottom: 10px;
+}
+
+#last-section h2 {
+  font-family: "Poppins", sans-serif;
+  font-size: 30px;
+  font-weight: 600;
+}
+
+#last-section p {
+  color: #707070;
+  font-family: "Poppins", sans-serif;
+  font-size: 15px;
+}
+
+form{
+   display: flex;
+   justify-content: center;
+   gap: 0;
+}
+input{
+  padding: 15px 20px;
+  width: 60%;
+  border-bottom-right-radius: 0;
+  border-top-right-radius: 0;
+}
+
+.one-btn{
+  border-bottom-left-radius: 0;
+  border-top-left-radius: 0;
+}
+

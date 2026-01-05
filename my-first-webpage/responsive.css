@@ -1,0 +1,50 @@
+@media screen and (max-width: 1200px) {}
+
+@media screen and (max-width: 992px) {
+  #display {
+    flex-wrap: wrap;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+  }
+
+  .heading {
+    text-align: center;
+  }
+  #tv-img{
+    align-items: center;
+  }
+
+}
+
+@media screen and (max-width: 640px) {
+  .common {
+    width: 95%;
+    margin: 0 auto;
+  }
+
+  .header-img img {
+    width: 90%;
+  }
+
+  #menu-bar {
+    padding-top: 15px;
+  }
+  #tv-img img {
+    max-width: 280px;
+    padding-right: 50px;
+  }
+  .heading {
+    text-align: center;
+  }
+  .btn {
+  padding: 15px;
+}
+  input{
+  width: 80%;
+  padding: 10px;
+}
+#last-section{
+  padding: 20px;
+}
+}
